@@ -198,11 +198,11 @@
 
     /* Hero-секция */
     .hero {
-      padding: 76px 0 56px;
+      padding: 64px 0 56px;
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
+      grid-template-columns: 1.1fr 0.9fr;
       gap: 44px;
-      align-items: center;
+      align-items: start;
     }
 
     .badge {
@@ -247,7 +247,7 @@
     .hero-subtitle {
       color: var(--text-muted);
       font-size: 17px;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
       max-width: 520px;
     }
 
@@ -302,6 +302,69 @@
       height: 22px;
       fill: currentColor;
       flex-shrink: 0;
+    }
+
+    /* Блок предупреждения Windows SmartScreen — на самом видном месте */
+    .windows-warning {
+      margin-top: 22px;
+      max-width: 520px;
+      background: linear-gradient(135deg, rgba(0, 78, 152, 0.42), rgba(20, 14, 38, 0.88));
+      border: 2px solid #38bdf8;
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: 0 0 32px rgba(56, 189, 248, 0.35), 0 12px 30px rgba(0, 0, 0, 0.55);
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 16px;
+      align-items: center;
+      animation: warningPulse 3s ease-in-out infinite;
+    }
+
+    @keyframes warningPulse {
+      0%, 100% { box-shadow: 0 0 24px rgba(56, 189, 248, 0.3), 0 12px 30px rgba(0, 0, 0, 0.55); }
+      50% { box-shadow: 0 0 42px rgba(56, 189, 248, 0.65), 0 12px 30px rgba(0, 0, 0, 0.55); }
+    }
+
+    .windows-warning img {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      cursor: zoom-in;
+      display: block;
+      background: #005a9e;
+    }
+
+    .windows-warning-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #7dd3fc;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .windows-warning p {
+      font-size: 13.5px;
+      color: #e0f2fe;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .windows-warning strong {
+      color: #fff;
+    }
+
+    .windows-warning-hint {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: #bae6fd;
+      background: rgba(2, 132, 199, 0.25);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 10px;
+      padding: 6px 10px;
+      display: inline-block;
     }
 
     /* Карточка скриншота */
@@ -533,6 +596,12 @@
       .nav-links {
         display: none;
       }
+      .windows-warning {
+        grid-template-columns: 1fr;
+      }
+      .windows-warning img {
+        max-width: 220px;
+      }
     }
   </style>
 </head>
@@ -585,6 +654,21 @@
         </svg>
         Скачать Strix Launcher (.exe)
       </a>
+
+      <!-- Заметное предупреждение Windows SmartScreen -->
+      <div class="windows-warning">
+        <img src="windows_warning.png" alt="Предупреждение Windows SmartScreen" 
+             onerror="this.src='https://placehold.co/240x220/005a9e/ffffff?text=SmartScreen'">
+        <div>
+          <div class="windows-warning-title">⚠️ Почему Windows предупреждает?</div>
+          <p>
+            У нас <strong>нет сертификата Microsoft за 30 000 рублей</strong>, поэтому Windows Defender SmartScreen предупреждает о новом файле.
+          </p>
+          <div class="windows-warning-hint">
+            Нажмите <strong>«Подробнее» → «Выполнить в любом случае»</strong> — файл полностью безопасен.
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="screenshot-card">
@@ -770,11 +854,11 @@
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Модальное окно для скриншотов
+    // Модальное окно для скриншотов (включая предупреждение Windows)
     const modal = document.getElementById('imgModal');
     const modalImg = document.getElementById('modalImg');
 
-    document.querySelectorAll('.screenshot-card img').forEach(img => {
+    document.querySelectorAll('.screenshot-card img, .windows-warning img').forEach(img => {
       img.addEventListener('click', () => {
         modalImg.src = img.src;
         modal.classList.add('active');
