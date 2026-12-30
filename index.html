@@ -552,19 +552,27 @@
       margin-top: 4px;
     }
 
-    .vt-frame {
-      padding: 8px;
-      border-radius: 20px;
-      background: linear-gradient(135deg, rgba(52, 211, 153, 0.55), rgba(168, 85, 247, 0.4));
-      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+    /* Кнопка перехода на отчёт VirusTotal */
+    .vt-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 30px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #059669, #10b981);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
     }
 
-    .vt-frame img {
-      width: 100%;
-      display: block;
-      border-radius: 14px;
-      cursor: zoom-in;
-      background: #0d1117;
+    .vt-link-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.7);
     }
 
     /* Секция Right Shift / ClickGUI */
@@ -763,7 +771,10 @@
       </div>
 
       <!-- Быстрая ссылка на проверку VirusTotal -->
-      <a href="#virustotal" class="vt-mini-link">
+      <a href="https://www.virustotal.com/gui/file/7da621242251bc4ce6226be2b577370233d3048b355d627f10578be14cffbcb4"
+         target="_blank"
+         rel="noopener"
+         class="vt-mini-link">
         <span>🛡️ Проверено на VirusTotal — 50+ антивирусов, 0 детектов</span>
         <span class="badge-ok">Undetected</span>
       </a>
@@ -802,12 +813,16 @@
         </div>
       </div>
 
-      <div class="vt-frame">
-        <img src="virustotal_check.png" alt="Скриншот проверки Strix Launcher на VirusTotal — 0 детектов" 
-             onerror="this.src='https://placehold.co/1200x620/0d1117/34d399?text=virustotal_check.png'">
-      </div>
-      <div class="img-caption">
-        Скриншот вкладки DETECTION на VirusTotal — напротив каждого антивируса зелёная галочка и статус Undetected (нажмите, чтобы увеличить)
+      <div style="text-align: center; margin-top: 28px;">
+        <a href="https://www.virustotal.com/gui/file/7da621242251bc4ce6226be2b577370233d3048b355d627f10578be14cffbcb4"
+           target="_blank"
+           rel="noopener"
+           class="vt-link-btn">
+          🛡️ Открыть полный отчёт на VirusTotal
+        </a>
+        <p style="margin-top: 12px; font-size: 13px; color: var(--text-muted);">
+          Откроется страница с результатами проверки хеша файла (0 детектов)
+        </p>
       </div>
     </div>
   </section>
@@ -988,11 +1003,11 @@
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Модальное окно для скриншотов (включая предупреждение Windows и VirusTotal)
+    // Модальное окно для скриншотов (включая предупреждение Windows)
     const modal = document.getElementById('imgModal');
     const modalImg = document.getElementById('modalImg');
 
-    document.querySelectorAll('.screenshot-card img, .windows-warning img, .vt-frame img').forEach(img => {
+    document.querySelectorAll('.screenshot-card img, .windows-warning img').forEach(img => {
       img.addEventListener('click', () => {
         modalImg.src = img.src;
         modal.classList.add('active');
