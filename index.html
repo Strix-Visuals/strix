@@ -24,8 +24,15 @@
       --green-ok: #34d399;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       font-family: 'Inter', sans-serif;
@@ -58,8 +65,18 @@
       animation: floatAurora 14s ease-in-out infinite alternate;
     }
 
-    .beam-1 { top: -15%; left: 10%; background: linear-gradient(135deg, #2dd4bf, #7c3aed); }
-    .beam-2 { top: 10%; right: -10%; background: linear-gradient(135deg, #38bdf8, #a855f7); animation-delay: -5s; }
+    .beam-1 {
+      top: -15%;
+      left: 10%;
+      background: linear-gradient(135deg, #2dd4bf, #7c3aed);
+    }
+
+    .beam-2 {
+      top: 10%;
+      right: -10%;
+      background: linear-gradient(135deg, #38bdf8, #a855f7);
+      animation-delay: -5s;
+    }
 
     .stars {
       position: fixed;
@@ -86,7 +103,12 @@
       to { background-position: 550px 350px; }
     }
 
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+    /* Контейнер */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
     /* Навигация */
     header {
@@ -98,12 +120,26 @@
       border-bottom: 1px solid rgba(168, 85, 247, 0.18);
     }
 
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 74px; }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+    }
 
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+    }
 
     .brand-logo {
-      width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
       box-shadow: 0 0 18px rgba(168, 85, 247, 0.85);
       animation: pulseLogo 3s ease-in-out infinite;
       border: 1px solid rgba(216, 180, 254, 0.5);
@@ -115,109 +151,172 @@
     }
 
     .brand-name {
-      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: 0.5px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      letter-spacing: 0.5px;
       background: linear-gradient(90deg, #fff, #c4b5fd);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
 
-    .nav-links { display: flex; gap: 22px; list-style: none; }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
 
     .nav-links a {
-      color: var(--text-muted); text-decoration: none; font-size: 14px; font-weight: 500;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
       transition: color 0.25s, text-shadow 0.25s;
     }
-    .nav-links a:hover { color: #fff; text-shadow: 0 0 10px var(--purple-light); }
+
+    .nav-links a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px var(--purple-light);
+    }
 
     .nav-btn {
-      padding: 9px 18px; border-radius: 12px;
+      padding: 9px 18px;
+      border-radius: 12px;
       background: linear-gradient(135deg, #6d28d9, #9333ea);
-      color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
       box-shadow: 0 4px 18px rgba(124, 58, 237, 0.45);
       transition: transform 0.2s, box-shadow 0.2s;
     }
-    .nav-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(168, 85, 247, 0.75); }
+
+    .nav-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(168, 85, 247, 0.75);
+    }
 
     /* Hero-секция */
     .hero {
       padding: 64px 0 56px;
-      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 44px; align-items: start;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: start;
     }
 
     .badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
       background: rgba(139, 92, 246, 0.15);
       border: 1px solid rgba(168, 85, 247, 0.4);
-      color: #d8b4fe; font-size: 13px; font-weight: 600; margin-bottom: 18px;
+      color: #d8b4fe;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
     }
 
     .badge-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: var(--aurora-green); box-shadow: 0 0 10px var(--aurora-green);
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--aurora-green);
+      box-shadow: 0 0 10px var(--aurora-green);
       animation: blink 1.8s infinite;
     }
 
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-
-    .hero h1 {
-      font-family: 'Montserrat', sans-serif; font-size: 54px; line-height: 1.08; font-weight: 900; margin-bottom: 16px;
-      background: linear-gradient(120deg, #ffffff 10%, #c4b5fd 60%, #5eead4 100%);
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
     }
 
-    .hero-subtitle { color: var(--text-muted); font-size: 17px; margin-bottom: 28px; max-width: 520px; }
+    .hero h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 54px;
+      line-height: 1.08;
+      font-weight: 900;
+      margin-bottom: 16px;
+      background: linear-gradient(120deg, #ffffff 10%, #c4b5fd 60%, #5eead4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
 
-    /* Основная кнопка скачивания */
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 17px;
+      margin-bottom: 28px;
+      max-width: 520px;
+    }
+
+    /* Кнопка скачивания */
     .download-btn {
       position: relative;
-      display: inline-flex; align-items: center; justify-content: center; gap: 12px;
-      width: 100%; max-width: 420px; padding: 19px 32px; border-radius: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 420px;
+      padding: 19px 32px;
+      border-radius: 22px;
       background: linear-gradient(135deg, #6d28d9 0%, #9333ea 55%, #7c3aed 100%);
-      color: #fff; font-family: 'Montserrat', sans-serif; font-size: 18px; font-weight: 800;
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
       text-decoration: none;
-      box-shadow: 0 10px 30px rgba(124, 58, 237, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.35);
+      box-shadow: 
+        0 10px 30px rgba(124, 58, 237, 0.55),
+        inset 0 1px 1px rgba(255, 255, 255, 0.35);
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s;
       overflow: hidden;
     }
 
     .download-btn::before {
-      content: ''; position: absolute; top: 0; left: -120%; width: 80%; height: 100%;
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 80%;
+      height: 100%;
       background: linear-gradient(90deg, transparent, rgba(255,255,255,0.35), transparent);
-      transform: skewX(-25deg); animation: shine 3.5s infinite;
+      transform: skewX(-25deg);
+      animation: shine 3.5s infinite;
     }
 
-    @keyframes shine { 0% { left: -120%; } 35%, 100% { left: 140%; } }
-
-    .download-btn:hover { transform: translateY(-3px) scale(1.015); box-shadow: 0 14px 40px rgba(168, 85, 247, 0.8); }
-    .download-btn svg { width: 22px; height: 22px; fill: currentColor; flex-shrink: 0; }
-
-    /* Кнопка скачивания исходного кода */
-    .source-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      width: 100%; max-width: 420px; margin-top: 12px; padding: 15px 26px; border-radius: 18px;
-      background: linear-gradient(135deg, rgba(45, 212, 191, 0.18), rgba(124, 58, 237, 0.25));
-      border: 1.5px solid rgba(45, 212, 191, 0.55);
-      color: #ccfbf1; font-family: 'Montserrat', sans-serif; font-size: 15.5px; font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 6px 22px rgba(45, 212, 191, 0.18);
-      transition: transform 0.22s, box-shadow 0.22s, background 0.22s;
+    @keyframes shine {
+      0% { left: -120%; }
+      35%, 100% { left: 140%; }
     }
 
-    .source-btn:hover {
-      transform: translateY(-2px);
-      background: linear-gradient(135deg, rgba(45, 212, 191, 0.28), rgba(124, 58, 237, 0.38));
-      box-shadow: 0 10px 30px rgba(45, 212, 191, 0.35);
+    .download-btn:hover {
+      transform: translateY(-3px) scale(1.015);
+      box-shadow: 0 14px 40px rgba(168, 85, 247, 0.8);
     }
 
-    .source-btn svg { width: 18px; height: 18px; fill: currentColor; flex-shrink: 0; }
+    .download-btn svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
 
     /* Блок предупреждения Windows SmartScreen */
     .windows-warning {
-      margin-top: 22px; max-width: 520px;
+      margin-top: 22px;
+      max-width: 520px;
       background: linear-gradient(135deg, rgba(0, 78, 152, 0.42), rgba(20, 14, 38, 0.88));
-      border: 2px solid #38bdf8; border-radius: 20px; padding: 18px;
+      border: 2px solid #38bdf8;
+      border-radius: 20px;
+      padding: 18px;
       box-shadow: 0 0 32px rgba(56, 189, 248, 0.35), 0 12px 30px rgba(0, 0, 0, 0.55);
-      display: grid; grid-template-columns: 118px 1fr; gap: 16px; align-items: center;
+      display: grid;
+      grid-template-columns: 118px 1fr;
+      gap: 16px;
+      align-items: center;
       animation: warningPulse 3s ease-in-out infinite;
     }
 
@@ -227,190 +326,381 @@
     }
 
     .windows-warning img {
-      width: 100%; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.25);
-      cursor: zoom-in; display: block; background: #005a9e;
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      cursor: zoom-in;
+      display: block;
+      background: #005a9e;
     }
 
     .windows-warning-title {
-      font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 15px; color: #7dd3fc;
-      margin-bottom: 6px; display: flex; align-items: center; gap: 6px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #7dd3fc;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
 
-    .windows-warning p { font-size: 13.5px; color: #e0f2fe; line-height: 1.45; margin: 0; }
-    .windows-warning strong { color: #fff; }
+    .windows-warning p {
+      font-size: 13.5px;
+      color: #e0f2fe;
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    .windows-warning strong {
+      color: #fff;
+    }
 
     .windows-warning-hint {
-      margin-top: 8px; font-size: 12.5px; color: #bae6fd;
-      background: rgba(2, 132, 199, 0.25); border: 1px solid rgba(56, 189, 248, 0.35);
-      border-radius: 10px; padding: 6px 10px; display: inline-block;
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: #bae6fd;
+      background: rgba(2, 132, 199, 0.25);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 10px;
+      padding: 6px 10px;
+      display: inline-block;
     }
 
-    /* Мини-ссылка на VirusTotal */
+    /* Мини-ссылка на VirusTotal под предупреждением */
     .vt-mini-link {
-      margin-top: 14px; max-width: 520px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      padding: 12px 16px; border-radius: 16px;
+      margin-top: 14px;
+      max-width: 520px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 16px;
       background: rgba(16, 185, 129, 0.12);
       border: 1px solid rgba(52, 211, 153, 0.45);
-      color: #a7f3d0; text-decoration: none; font-size: 13.5px; font-weight: 600;
+      color: #a7f3d0;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
       transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
     }
 
     .vt-mini-link:hover {
-      transform: translateY(-2px); background: rgba(16, 185, 129, 0.2);
+      transform: translateY(-2px);
+      background: rgba(16, 185, 129, 0.2);
       box-shadow: 0 6px 22px rgba(52, 211, 153, 0.28);
     }
 
     .vt-mini-link span.badge-ok {
-      background: #10b981; color: #032217; padding: 3px 10px; border-radius: 999px;
-      font-weight: 800; font-size: 12px; white-space: nowrap;
+      background: #10b981;
+      color: #032217;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 12px;
+      white-space: nowrap;
     }
 
     /* Карточка скриншота */
     .screenshot-card {
-      position: relative; border-radius: 22px; padding: 8px;
+      position: relative;
+      border-radius: 22px;
+      padding: 8px;
       background: linear-gradient(135deg, rgba(168, 85, 247, 0.55), rgba(45, 212, 191, 0.35));
       box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 35px rgba(124, 58, 237, 0.28);
       transition: transform 0.35s ease;
     }
-    .screenshot-card:hover { transform: translateY(-5px) rotate(-0.4deg); }
 
-    .screenshot-card img {
-      width: 100%; display: block; border-radius: 16px; cursor: zoom-in; background: #120c24;
+    .screenshot-card:hover {
+      transform: translateY(-5px) rotate(-0.4deg);
     }
 
-    .img-caption { text-align: center; font-size: 13px; color: var(--text-muted); margin-top: 10px; }
+    .screenshot-card img {
+      width: 100%;
+      display: block;
+      border-radius: 16px;
+      cursor: zoom-in;
+      background: #120c24;
+    }
+
+    .img-caption {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
 
     /* Секции */
-    section { padding: 64px 0; }
-    .section-header { text-align: center; margin-bottom: 46px; }
+    section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 46px;
+    }
 
     .section-tag {
-      color: var(--aurora-green); font-weight: 700; font-size: 13px;
-      letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px;
+      color: var(--aurora-green);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
     }
 
     .section-title {
-      font-family: 'Montserrat', sans-serif; font-size: 36px; font-weight: 800; margin-bottom: 12px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 12px;
     }
 
-    .section-desc { color: var(--text-muted); max-width: 680px; margin: 0 auto; font-size: 16px; }
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
 
     /* Сетки и карточки */
-    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: center; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 34px;
+      align-items: center;
+    }
 
     .glass-panel {
-      background: var(--bg-card); border: 1px solid var(--border-glass); border-radius: 22px;
-      padding: 28px; backdrop-filter: blur(14px);
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 22px;
+      padding: 28px;
+      backdrop-filter: blur(14px);
       box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
       transition: transform 0.3s, border-color 0.3s;
     }
-    .glass-panel:hover { border-color: rgba(168, 85, 247, 0.55); }
 
-    .feature-list { list-style: none; display: grid; gap: 14px; margin-top: 18px; }
-    .feature-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; }
+    .glass-panel:hover {
+      border-color: rgba(168, 85, 247, 0.55);
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .feature-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 15px;
+    }
 
     .feature-icon {
-      width: 28px; height: 28px; border-radius: 9px;
-      background: rgba(139, 92, 246, 0.2); border: 1px solid rgba(168, 85, 247, 0.45);
-      display: grid; place-items: center; flex-shrink: 0;
-      font-size: 14px; color: #c084fc; font-weight: bold;
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: rgba(139, 92, 246, 0.2);
+      border: 1px solid rgba(168, 85, 247, 0.45);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      font-size: 14px;
+      color: #c084fc;
+      font-weight: bold;
     }
 
     /* Секция VirusTotal */
     .vt-section {
       background: linear-gradient(135deg, rgba(8, 38, 34, 0.72), rgba(16, 10, 34, 0.88));
-      border: 1px solid rgba(52, 211, 153, 0.38); border-radius: 26px; padding: 38px 32px;
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      border-radius: 26px;
+      padding: 38px 32px;
       box-shadow: 0 18px 50px rgba(0, 0, 0, 0.58), 0 0 35px rgba(16, 185, 129, 0.12);
     }
 
-    .vt-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
+    .vt-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
 
     .vt-stat {
-      background: rgba(7, 5, 16, 0.65); border: 1px solid rgba(52, 211, 153, 0.3);
-      border-radius: 16px; padding: 16px; text-align: center;
+      background: rgba(7, 5, 16, 0.65);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      border-radius: 16px;
+      padding: 16px;
+      text-align: center;
     }
 
     .vt-stat-num {
-      font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 900;
-      color: #6ee7b7; line-height: 1.2;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: #6ee7b7;
+      line-height: 1.2;
     }
-    .vt-stat-label { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
 
+    .vt-stat-label {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Кнопка перехода на отчёт VirusTotal */
     .vt-link-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-      padding: 16px 30px; border-radius: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 30px;
+      border-radius: 16px;
       background: linear-gradient(135deg, #059669, #10b981);
-      color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 16px;
-      text-decoration: none; box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
+      color: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.45);
       transition: transform 0.2s, box-shadow 0.2s;
     }
-    .vt-link-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(16, 185, 129, 0.7); }
 
-    /* ClickGUI */
+    .vt-link-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.7);
+    }
+
+    /* Секция Right Shift / ClickGUI */
     .shift-banner {
       background: linear-gradient(135deg, rgba(45, 20, 90, 0.85), rgba(16, 12, 36, 0.9));
-      border: 1px solid rgba(168, 85, 247, 0.4); border-radius: 24px;
-      padding: 42px 38px; text-align: center;
+      border: 1px solid rgba(168, 85, 247, 0.4);
+      border-radius: 24px;
+      padding: 42px 38px;
+      text-align: center;
       box-shadow: 0 16px 45px rgba(0, 0, 0, 0.5);
     }
-    .shift-banner p { color: var(--text-muted); max-width: 640px; margin: 0 auto; font-size: 16px; }
 
-    /* VPN / Lyrics */
+    .shift-banner p {
+      color: var(--text-muted);
+      max-width: 640px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    /* Секция VPN / Lyrics */
     .vpn-card {
       background: linear-gradient(135deg, rgba(16, 36, 32, 0.75), rgba(20, 14, 38, 0.88));
-      border: 1px solid rgba(52, 211, 153, 0.35); border-radius: 24px;
-      padding: 32px; box-shadow: 0 16px 45px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 16px 45px rgba(0, 0, 0, 0.55);
     }
 
     .vpn-status-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 6px 14px; border-radius: 999px;
-      background: rgba(52, 211, 153, 0.15); border: 1px solid rgba(52, 211, 153, 0.45);
-      color: #6ee7b7; font-weight: 700; font-size: 13px; margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: #6ee7b7;
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 16px;
     }
 
     .vpn-dot {
-      width: 9px; height: 9px; border-radius: 50%;
-      background: #4ade80; box-shadow: 0 0 12px #4ade80;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 12px #4ade80;
       animation: blink 1.5s infinite;
     }
 
-    /* Появление при скролле */
+    /* Анимация появления при скролле */
     .reveal {
-      opacity: 0; transform: translateY(28px);
+      opacity: 0;
+      transform: translateY(28px);
       transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
 
     /* Футер */
     footer {
       border-top: 1px solid rgba(168, 85, 247, 0.2);
-      padding: 36px 0; text-align: center; color: var(--text-muted); font-size: 14px; margin-top: 40px;
+      padding: 36px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 40px;
     }
-    footer a { color: #c084fc; text-decoration: none; }
 
-    /* Модалка */
-    .modal {
-      position: fixed; inset: 0; background: rgba(4, 2, 12, 0.92);
-      backdrop-filter: blur(10px); display: none; align-items: center; justify-content: center;
-      z-index: 999; padding: 24px; cursor: zoom-out;
+    footer a {
+      color: #c084fc;
+      text-decoration: none;
     }
-    .modal.active { display: flex; animation: fadeIn 0.25s ease; }
+
+    /* Модальное окно для увеличения скриншотов */
+    .modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(4, 2, 12, 0.92);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+
+    .modal.active {
+      display: flex;
+      animation: fadeIn 0.25s ease;
+    }
+
     .modal img {
-      max-width: 96vw; max-height: 92vh; border-radius: 16px;
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 16px;
       box-shadow: 0 0 50px rgba(168, 85, 247, 0.6);
     }
 
-    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
 
     @media (max-width: 900px) {
-      .hero, .grid-2 { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 38px; }
-      .nav-links { display: none; }
-      .windows-warning { grid-template-columns: 1fr; }
-      .windows-warning img { max-width: 220px; }
-      .vt-stats { grid-template-columns: 1fr; }
+      .hero, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 38px;
+      }
+      .nav-links {
+        display: none;
+      }
+      .windows-warning {
+        grid-template-columns: 1fr;
+      }
+      .windows-warning img {
+        max-width: 220px;
+      }
+      .vt-stats {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
@@ -454,22 +744,18 @@
         Быстрый, красивый и продуманный лаунчер Minecraft с каталогом Modrinth, встроенными системными модами и продвинутым ClickGUI на правый Shift.
       </p>
 
+      <!-- Кнопка скачивания -->
       <a href="https://www.dropbox.com/scl/fi/xiw6f9vgmeds7tavb4v0f/Strix-Launcher.exe?rlkey=982ui0giezt68u7s3r8cva0jc&st=rekgbxlf&dl=1" 
-         class="download-btn" target="_blank" rel="noopener">
+         class="download-btn" 
+         target="_blank" 
+         rel="noopener">
         <svg viewBox="0 0 24 24">
           <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/>
         </svg>
         Скачать Strix Launcher (.exe)
       </a>
 
-      <a href="https://www.dropbox.com/scl/fi/iktwgg29qyq9n0csoqdjz/Source-code.zip?rlkey=1mq3ensxn3uvuyzysmoveuvl0&st=f73rswrp&dl=1"
-         class="source-btn" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24">
-          <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
-        </svg>
-        Скачать исходный код (.zip)
-      </a>
-
+      <!-- Заметное предупреждение Windows SmartScreen -->
       <div class="windows-warning">
         <img src="windows_warning.png" alt="Предупреждение Windows SmartScreen" 
              onerror="this.src='https://placehold.co/240x220/005a9e/ffffff?text=SmartScreen'">
@@ -484,8 +770,11 @@
         </div>
       </div>
 
+      <!-- Быстрая ссылка на проверку VirusTotal -->
       <a href="https://www.virustotal.com/gui/file/7da621242251bc4ce6226be2b577370233d3048b355d627f10578be14cffbcb4"
-         target="_blank" rel="noopener" class="vt-mini-link">
+         target="_blank"
+         rel="noopener"
+         class="vt-mini-link">
         <span>🛡️ Проверено на VirusTotal — 50+ антивирусов, 0 детектов</span>
         <span class="badge-ok">Undetected</span>
       </a>
@@ -510,14 +799,25 @@
       </div>
 
       <div class="vt-stats">
-        <div class="vt-stat"><div class="vt-stat-num">50+</div><div class="vt-stat-label">Антивирусных движков</div></div>
-        <div class="vt-stat"><div class="vt-stat-num">0</div><div class="vt-stat-label">Обнаружений (детектов)</div></div>
-        <div class="vt-stat"><div class="vt-stat-num">100%</div><div class="vt-stat-label">Статус Undetected</div></div>
+        <div class="vt-stat">
+          <div class="vt-stat-num">50+</div>
+          <div class="vt-stat-label">Антивирусных движков</div>
+        </div>
+        <div class="vt-stat">
+          <div class="vt-stat-num">0</div>
+          <div class="vt-stat-label">Обнаружений (детектов)</div>
+        </div>
+        <div class="vt-stat">
+          <div class="vt-stat-num">100%</div>
+          <div class="vt-stat-label">Статус Undetected</div>
+        </div>
       </div>
 
       <div style="text-align: center; margin-top: 28px;">
         <a href="https://www.virustotal.com/gui/file/7da621242251bc4ce6226be2b577370233d3048b355d627f10578be14cffbcb4"
-           target="_blank" rel="noopener" class="vt-link-btn">
+           target="_blank"
+           rel="noopener"
+           class="vt-link-btn">
           🛡️ Открыть полный отчёт на VirusTotal
         </a>
         <p style="margin-top: 12px; font-size: 13px; color: var(--text-muted);">
@@ -544,9 +844,179 @@
           Перейдите во вкладку «Моды» → «Каталог Modrinth», найдите нужный мод и нажмите кнопку «Установить». Лаунчер сам отслеживает зависимости и показывает уже установленные дополнения.
         </p>
         <ul class="feature-list">
-          <li><span class="feature-icon">✓</span><span><strong>База из 13 814 модов</strong> с актуальными версиями под Fabric 1.21.11.</span></li>
-          <li><span class="feature-icon">⚡</span><span><strong>Оптимизация из коробки:</strong> Sodium, Entity Culling и FerriteCore доступны сразу.</span></li>
-          <li><span class="feature-icon">🎨</span><span><strong>Шейдеры и API:</strong> Iris Shaders, Fabric API, Cloth Config API в каталоге.</span></li>
-          <li><span class="feature-icon">📁</span><span><strong>Кнопка «Папка модов»</strong> и «+ Добавить JAR» для ручной установки.</span></li>
+          <li>
+            <span class="feature-icon">✓</span>
+            <span><strong>База из 13 814 модов</strong> с актуальными версиями под Fabric 1.21.11.</span>
+          </li>
+          <li>
+            <span class="feature-icon">⚡</span>
+            <span><strong>Оптимизация из коробки:</strong> Sodium, Entity Culling и FerriteCore доступны сразу.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🎨</span>
+            <span><strong>Шейдеры и API:</strong> Iris Shaders, Fabric API, Cloth Config API в каталоге.</span>
+          </li>
+          <li>
+            <span class="feature-icon">📁</span>
+            <span><strong>Кнопка «Папка модов»</strong> и «+ Добавить JAR» для ручной установки.</span>
+          </li>
         </ul>
-      </
+      </div>
+
+      <div class="screenshot-card">
+        <img src="strix_mods.png" alt="Каталог Modrinth в Strix" 
+             onerror="this.src='https://placehold.co/800x520/140c28/a855f7?text=strix_mods.png'">
+        <div class="img-caption">Вкладка «Каталог Modrinth» в Strix</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Системные моды -->
+  <section id="system" class="container reveal">
+    <div class="section-header">
+      <div class="section-tag">Ядро лаунчера</div>
+      <h2 class="section-title">Системные моды</h2>
+      <p class="section-desc">
+        Встроены прямо в Strix. Удалить их нельзя — перед запуском игры лаунчер автоматически проверяет целостность файлов.
+      </p>
+    </div>
+
+    <div class="grid-2">
+      <div class="screenshot-card">
+        <img src="strix_system.png" alt="Системные моды Strix" 
+             onerror="this.src='https://placehold.co/600x720/140c28/a855f7?text=strix_system.png'">
+        <div class="img-caption">Список системных модов Strix</div>
+      </div>
+
+      <div class="glass-panel">
+        <h3 style="font-size: 21px; margin-bottom: 14px;">🔒 Защищённые компоненты</h3>
+        <ul class="feature-list">
+          <li>
+            <span class="feature-icon">🔒</span>
+            <span><strong>Fabric API (0.141.6+1.21.11)</strong> — базовое ядро и хуки для работы всех модов.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🔒</span>
+            <span><strong>In-Game Account Switcher (9.0.8+1.21.11-fabric)</strong> — быстрое переключение аккаунтов прямо в игре.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🔒</span>
+            <span><strong>MCEF Modern (0.3.3+mc1.21.11.jcef146.0.10)</strong> — современный движок Chromium для внутриигровых интерфейсов и отображения текстов.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🔒</span>
+            <span><strong>StrixVisuals (1.1.0)</strong> — фирменные визуальные улучшения и интеграция с ClickGUI.</span>
+          </li>
+        </ul>
+        <p style="margin-top: 18px; font-size: 14px; color: #a7f3d0; background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.3); padding: 12px 14px; border-radius: 12px;">
+          ✓ Перед каждым запуском лаунчер сам проверяет файлы системных модов и восстанавливает их при необходимости.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ClickGUI на Right Shift -->
+  <section id="clickgui" class="container reveal">
+    <div class="shift-banner">
+      <div class="section-tag" style="margin-bottom: 6px;">Управление</div>
+      <h2 class="section-title" style="font-size: 30px; margin-bottom: 12px;">ClickGUI открывается на Правый Shift</h2>
+      <p>
+        Во время игры нажмите клавишу <strong>Right Shift (Правый Shift)</strong>, чтобы мгновенно открыть меню ClickGUI и настроить модули StrixVisuals без выхода из мира.
+      </p>
+    </div>
+  </section>
+
+  <!-- Lyrics и NoDramaVPN -->
+  <section id="vpn" class="container reveal">
+    <div class="section-header">
+      <div class="section-tag">Важное примечание</div>
+      <h2 class="section-title">Функция Lyrics и NoDramaVPN</h2>
+      <p class="section-desc">
+        Встроенная функция отображения текста песен (Lyrics) обращается к внешним сервисам, поэтому работает только при включённом VPN.
+      </p>
+    </div>
+
+    <div class="vpn-card grid-2">
+      <div>
+        <div class="vpn-status-badge">
+          <span class="vpn-dot"></span>
+          Рекомендуемый VPN для Lyrics
+        </div>
+        <h3 style="font-family: 'Montserrat', sans-serif; font-size: 26px; margin-bottom: 12px;">
+          Наш выбор — NoDramaVPN
+        </h3>
+        <p style="color: var(--text-muted); margin-bottom: 16px; font-size: 15.5px;">
+          Для стабильной работы <strong>Lyrics</strong> и загрузки внешних данных в MCEF Modern мы рекомендуем использовать <strong>NoDramaVPN</strong>. Быстрое подключение в один клик, низкая задержка и стабильный канал.
+        </p>
+        <ul class="feature-list">
+          <li>
+            <span class="feature-icon">🌐</span>
+            <span>Высокая скорость и стабильное соединение без задержек.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🎵</span>
+            <span>Обеспечивает бесперебойную работу <strong>Lyrics</strong> в лаунчере Strix.</span>
+          </li>
+          <li>
+            <span class="feature-icon">🛡️</span>
+            <span>Простой интерфейс: достаточно нажать центральную зелёную кнопку питания.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="screenshot-card" style="background: linear-gradient(135deg, rgba(74, 222, 128, 0.45), rgba(124, 58, 237, 0.4));">
+        <img src="nodrama_vpn.png" alt="NoDramaVPN интерфейс" 
+             onerror="this.src='https://placehold.co/600x540/0f1f1a/4ade80?text=nodrama_vpn.png'">
+        <div class="img-caption">NoDramaVPN — быстрый и стабильный VPN для работы Lyrics</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 12px;">
+        <strong>Strix Launcher</strong> • Minecraft Fabric 1.21.11
+      </p>
+      <p>
+        <a href="https://www.dropbox.com/scl/fi/xiw6f9vgmeds7tavb4v0f/Strix-Launcher.exe?rlkey=982ui0giezt68u7s3r8cva0jc&st=rekgbxlf&dl=1" target="_blank" rel="noopener">
+          Скачать Strix-Launcher.exe
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно для просмотра скриншотов -->
+  <div class="modal" id="imgModal">
+    <img src="" alt="Увеличенный скриншот" id="modalImg">
+  </div>
+
+  <script>
+    // Плавное появление секций при прокрутке
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Модальное окно для скриншотов (включая предупреждение Windows)
+    const modal = document.getElementById('imgModal');
+    const modalImg = document.getElementById('modalImg');
+
+    document.querySelectorAll('.screenshot-card img, .windows-warning img').forEach(img => {
+      img.addEventListener('click', () => {
+        modalImg.src = img.src;
+        modal.classList.add('active');
+      });
+    });
+
+    modal.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+  </script>
+</body>
+</html>
